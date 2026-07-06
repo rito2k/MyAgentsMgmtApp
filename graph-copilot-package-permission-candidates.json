@@ -1,0 +1,584 @@
+[
+  {
+    "Value": "AgentCard.ReadWrite.ManagedBy",
+    "DisplayName": "Read and write managed-by agent cards in Agent Registry",
+    "Description": "Allows the app to read and update agent cards that designate the calling app as their manager and manage their skills in your organization's Agent Registry without a signed-in user.",
+    "Id": "9c4a07db-e0c1-4fb0-8e85-dfd8ae3b8201"
+  },
+  {
+    "Value": "AgentCardManifest.Read.All",
+    "DisplayName": "Read all agent card manifests in Agent Registry",
+    "Description": "Allows the app to read all agent card manifests in your organization's Agent Registry without a signed-in user.",
+    "Id": "3ee18438-e6e5-4858-8f1c-d7b723b45213"
+  },
+  {
+    "Value": "AgentCardManifest.ReadWrite.All",
+    "DisplayName": "Read and write all agent card manifests in Agent Registry",
+    "Description": "Allows the app to read and write to all agent card manifests in your organization's Agent Registry without a signed-in user.",
+    "Id": "228b1a03-f7ca-4348-b50d-e8a547ab61af"
+  },
+  {
+    "Value": "AgentCardManifest.ReadWrite.ManagedBy",
+    "DisplayName": "Read and write managed-by agent card manifests in Agent Registry",
+    "Description": "Allows the app to read and write agent card manifests that name it as manager in your organization's Agent Registry without a signed-in user.",
+    "Id": "77f6034c-52f5-4526-9fa1-d55a67e72cc4"
+  },
+  {
+    "Value": "AgentCollection.Read.All",
+    "DisplayName": "Read all collections in Agent Registry",
+    "Description": "Allows the app to read all collections and their membership in your organization's Agent Registry without a signed-in user.",
+    "Id": "e65ee1da-d1d5-467b-bdd0-3e9bb94e6e0c"
+  },
+  {
+    "Value": "AgentCollection.ReadWrite.All",
+    "DisplayName": "Read and write all collections in Agent Registry",
+    "Description": "Allows the app to create, read, update, and delete all collections and manage their membership in your organization's Agent Registry without a signed-in user.",
+    "Id": "feb31d7d-a227-4487-898c-e014840d07b3"
+  },
+  {
+    "Value": "AgentCollection.ReadWrite.ManagedBy",
+    "DisplayName": "Read and write managed-by collections in Agent Registry",
+    "Description": "Allows the app to create, read, update, and delete collections that designate the calling app as their manager and manage their membership in your organization's Agent Registry without a signed-in user.",
+    "Id": "2e0fb698-9996-479f-926b-ce63f4397829"
+  },
+  {
+    "Value": "AgentIdentity.Create.All",
+    "DisplayName": "Create agent identities without an agent blueprint parent",
+    "Description": "Allows the app to create agent identities, even if the app is not the parent agent identity blueprint.",
+    "Id": "ad25cc1d-84d8-47df-a08e-b34c2e800819"
+  },
+  {
+    "Value": "AgentIdentity.CreateAsManager",
+    "DisplayName": "Create agent identities linked to itself.",
+    "Description": "Allows the app to create linked agent identities without a signed-in user.",
+    "Id": "4c390976-b2b7-42e0-9187-c6be3bead001"
+  },
+  {
+    "Value": "AgentIdentity.DeleteRestore.All",
+    "DisplayName": "Delete and restore agent identities",
+    "Description": "Allows the app to delete and restore agent identities without a signed-in user.",
+    "Id": "5b016f9b-18eb-41d4-869a-66931914d1c8"
+  },
+  {
+    "Value": "AgentIdentity.EnableDisable.All",
+    "DisplayName": "Enable or disable agent identities",
+    "Description": "Allows the app to enable or disable agent identities without a signed-in user.",
+    "Id": "69ee0943-4fa4-4ec8-8e52-d12e4ea661a3"
+  },
+  {
+    "Value": "AgentIdentity.Read.All",
+    "DisplayName": "Read all agent identities",
+    "Description": "Allows the app to read all agent identities without a signed-in user.",
+    "Id": "b2b8f011-2898-4234-9092-5059f6c1ebfa"
+  },
+  {
+    "Value": "AgentIdentity.ReadWrite.All",
+    "DisplayName": "Read and write all agent identities",
+    "Description": "Allows the app to read, update, and delete agent identities without a signed-in user.",
+    "Id": "dcf7150a-88d4-4fe6-9be1-c2744c455397"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.AddRemoveCreds.All",
+    "DisplayName": "Update agent identity blueprint credentials",
+    "Description": "Allows updating agent identity blueprint credentials without a signed-in user.",
+    "Id": "0510736e-bdfb-4b37-9a1f-89b4a074763a"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.Create",
+    "DisplayName": "Create agent identity blueprints.",
+    "Description": "Allows creating new agent identity blueprints without a signed-in user.",
+    "Id": "ea4b2453-ad2d-4d94-9155-10d5d9493ce9"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.DeleteRestore.All",
+    "DisplayName": "Delete and restore agent identity blueprints.",
+    "Description": "Allows deleting or restoring agent identity blueprints without a signed-in user.",
+    "Id": "3f80b699-6405-4e36-a4df-4f19950ff91e"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.Read.All",
+    "DisplayName": "Read all agent identity blueprints",
+    "Description": "Allows the app to read all agent identity blueprints without a signed-in user.",
+    "Id": "7547a7d1-36fa-4479-9c31-559a600eaa4f"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.ReadWrite.All",
+    "DisplayName": "Read and write all agent identity blueprints.",
+    "Description": "Allows the app to read, update, create, and delete agent identity blueprints without a signed-in user.",
+    "Id": "7fddd33b-d884-4ec0-8696-72cff90ff825"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.UpdateAuthProperties.All",
+    "DisplayName": "Update agent identity blueprint authorization and authentication properties",
+    "Description": "Allows updating agent identity blueprint authorization and authentication properties without a signed-in user.",
+    "Id": "19202363-278e-49c2-bf00-391e2ba00881"
+  },
+  {
+    "Value": "AgentIdentityBlueprint.UpdateBranding.All",
+    "DisplayName": "Update agent identity blueprint branding",
+    "Description": "Allows updating agent identity blueprint branding without a signed-in user.",
+    "Id": "76232daa-a1e4-4544-b664-495a006513bf"
+  },
+  {
+    "Value": "AgentIdentityBlueprintPrincipal.Create",
+    "DisplayName": "Create agent identity blueprint principals.",
+    "Description": "Allows creating new agent identity blueprint principals without a signed-in user.",
+    "Id": "8959696d-d07e-4916-9b1e-3ba9ce459161"
+  },
+  {
+    "Value": "AgentIdentityBlueprintPrincipal.DeleteRestore.All",
+    "DisplayName": "Delete and restore agent identity blueprint principals.",
+    "Description": "Allows deleting or restoring agent identity blueprint principals without a signed-in user.",
+    "Id": "f86a2dd8-9298-4675-bd78-f5a3572da2d7"
+  },
+  {
+    "Value": "AgentIdentityBlueprintPrincipal.EnableDisable.All",
+    "DisplayName": "Enable or disable agent identity blueprint principals.",
+    "Description": "Allows enabling or disabling agent identity blueprint principals without a signed-in user.",
+    "Id": "a0bdd23d-8b19-4682-b428-574d96527c6f"
+  },
+  {
+    "Value": "AgentIdentityBlueprintPrincipal.Read.All",
+    "DisplayName": "Read agent identity blueprint principals.",
+    "Description": "Allows reading agent identity blueprint principals without a signed-in user.",
+    "Id": "9361dea9-4524-493d-941d-f1b65aaf6c7c"
+  },
+  {
+    "Value": "AgentIdentityBlueprintPrincipal.ReadWrite.All",
+    "DisplayName": "Read and write all agent identity blueprint principals.",
+    "Description": "Allows the app to read, update, create, and delete agent identity blueprint principals without a signed-in user.",
+    "Id": "3bc933bc-8b4d-4cb6-ac49-b73774299250"
+  },
+  {
+    "Value": "AgentIdUser.ReadWrite.All",
+    "DisplayName": "Read and write all agent ID users' full profiles",
+    "Description": "Allows the app to create agent users, read and update agent ID user profiles and read basic company properties, delete and restore agent users without a signed in user.",
+    "Id": "b782c9ad-6f2b-4894-a21b-72bf22417f0a"
+  },
+  {
+    "Value": "AgentIdUser.ReadWrite.IdentityParentedBy",
+    "DisplayName": "Read and write full profiles of agent ID users under an agent blueprint",
+    "Description": "Allows the app to create agent users, read and update agent ID user profiles, delete and restore agent users under an agent blueprint, and read basic company properties without a signed-in user.",
+    "Id": "4aa6e624-eee0-40ab-bdd8-f9639038a614"
+  },
+  {
+    "Value": "AgentInstance.Read.All",
+    "DisplayName": "Read all agent instances in Agent Registry",
+    "Description": "Allows the app to read all agent instances and their related collections in your organization's Agent Registry without a signed-in user.",
+    "Id": "799a4732-85b8-4c67-b048-75f0e88a232b"
+  },
+  {
+    "Value": "AgentInstance.ReadWrite.All",
+    "DisplayName": "Read and write all agent instances in Agent Registry",
+    "Description": "Allows the app to create, read, update, and delete all agent instances in your organization's Agent Registry without a signed-in user.",
+    "Id": "07abdd95-78dc-4353-bd32-09f880ea43d0"
+  },
+  {
+    "Value": "AgentInstance.ReadWrite.ManagedBy",
+    "DisplayName": "Read and write managed-by agent instances in Agent Registry",
+    "Description": "Allows the app to create, read, update, and delete agent instances that designate the calling app as their manager in your organization's Agent Registry without a signed-in user.",
+    "Id": "782ab1bf-24f1-4c27-8bbc-2006d42792a6"
+  },
+  {
+    "Value": "AgentRegistration.Read.All",
+    "DisplayName": "Read all agent registrations",
+    "Description": "Allows the app to read agent registration information without a signed-in user.",
+    "Id": "d3acceb6-4673-47c0-aeac-582f2c7cf72c"
+  },
+  {
+    "Value": "AgentRegistration.ReadWrite.All",
+    "DisplayName": "Read and write all agent registrations",
+    "Description": "Allows the app to read and write agent registration information without a signed-in user.",
+    "Id": "39fb8c64-7bd3-4107-8515-14d6e55ddda4"
+  },
+  {
+    "Value": "AiEnterpriseInteraction.Read.All",
+    "DisplayName": "Read all AI enterprise interactions.",
+    "Description": "Allows the app to read all AI enterprise interactions.",
+    "Id": "839c90ab-5771-41ee-aef8-a562e8487c1e"
+  },
+  {
+    "Value": "AppCatalog.Read.All",
+    "DisplayName": "Read all app catalogs",
+    "Description": "Allows the app to read apps in the app catalogs without a signed-in user.",
+    "Id": "e12dae10-5a57-4817-b79d-dfbec5348930"
+  },
+  {
+    "Value": "AppCatalog.ReadWrite.All",
+    "DisplayName": "Read and write to all app catalogs",
+    "Description": "Allows the app to create, read, update, and delete apps in the app catalogs without a signed-in user.",
+    "Id": "dc149144-f292-421e-b185-5953f2e98d7f"
+  },
+  {
+    "Value": "CallAiInsights.Read.All",
+    "DisplayName": "Read all AI Insights for calls.",
+    "Description": "Allows the app to read all AI Insights for all calls, without a signed-in user.",
+    "Id": "792b782b-7822-4b92-8103-77e44f2f706c"
+  },
+  {
+    "Value": "CopilotPackages.Read.All",
+    "DisplayName": "Read all packages information",
+    "Description": "Allows the app to read packages information without a signed-in user.",
+    "Id": "72f0655d-6228-4ddc-8e1b-164973b9213b"
+  },
+  {
+    "Value": "CopilotPackages.ReadWrite.All",
+    "DisplayName": "Read and update all packages information",
+    "Description": "Allows the app to read and update packages information without a signed-in user.",
+    "Id": "ed31732f-9495-47ed-ba3b-4ed0948c1c64"
+  },
+  {
+    "Value": "CopilotPolicySettings.Read",
+    "DisplayName": "Read Copilot policy settings",
+    "Description": "Allows the app to read Copilot policy settings for the organization, without a signed-in user.",
+    "Id": "556d5e2e-1081-4452-8147-26c3a1b06f58"
+  },
+  {
+    "Value": "CopilotPolicySettings.ReadWrite",
+    "DisplayName": "Read and write Copilot policy settings",
+    "Description": "Allows the app to read and write Copilot policy settings for the organization, without a signed-in user.",
+    "Id": "cc147c17-b8e8-4d3f-9f94-aa9e279a079a"
+  },
+  {
+    "Value": "Domain-InternalFederation.Read.All",
+    "DisplayName": "Read internal federation configuration for a domain.",
+    "Description": "Allows the app to read internal federation configuration for a domain.",
+    "Id": "c0e5a7b0-e8b7-40a7-b8e0-8249e6ea81d5"
+  },
+  {
+    "Value": "Domain-InternalFederation.ReadWrite.All",
+    "DisplayName": "Create, read, update and delete internal federation configuration for a domain.",
+    "Description": "Allows the app to create, read, update and delete internal federation configuration for a domain.",
+    "Id": "64d40371-8d58-4270-bc8a-b4a66de36b9a"
+  },
+  {
+    "Value": "Domain.Read.All",
+    "DisplayName": "Read domains",
+    "Description": "Allows the app to read all domain properties without a signed-in user.",
+    "Id": "dbb9058a-0e50-45d7-ae91-66909b5d4664"
+  },
+  {
+    "Value": "Domain.ReadWrite.All",
+    "DisplayName": "Read and write domains",
+    "Description": "Allows the app to read and write all domain properties without a signed in user.  Also allows the app to add,  verify and remove domains.",
+    "Id": "7e05723c-0bb0-42da-be95-ae9f08a6e53c"
+  },
+  {
+    "Value": "FileStorageContainer.Selected",
+    "DisplayName": "Access selected file storage containers",
+    "Description": "Allows the application to utilize the file storage container platform to manage containers, without a signed-in user. The specific file storage containers and the permissions granted to them will be configured in Microsoft 365 by the developer of each container type.",
+    "Id": "40dc41bc-0f7e-42ff-89bd-d9516947e474"
+  },
+  {
+    "Value": "FileStorageContainerTypeReg.Selected",
+    "DisplayName": "Access selected file storage container type registrations",
+    "Description": "Allows the application to manage file storage container type registrations without a signed-in user.",
+    "Id": "2dcc6599-bd30-442b-8f11-90f88ad441dc"
+  },
+  {
+    "Value": "IdentityRiskyAgent.Read.All",
+    "DisplayName": "Read all risky agents information",
+    "Description": "Allows the app to read the risky agents information in your organization without a signed-in user.",
+    "Id": "4aadfb66-d49a-414a-a883-d8c240b6fa33"
+  },
+  {
+    "Value": "IdentityRiskyAgent.ReadWrite.All",
+    "DisplayName": "Read and write risky agents information",
+    "Description": "Allows the app to read and update risky agents information in your organization without a signed-in user.",
+    "Id": "dca4e4fd-a7cf-4e6f-86d1-d1ec094d766e"
+  },
+  {
+    "Value": "Mail-Advanced.ReadWrite.All",
+    "DisplayName": "Read and write mail in all mailboxes, including modifying existing non-draft mails",
+    "Description": "Allows the app to create, read, update, and delete all email, including contents of non-draft emails in user mailboxes, without a signed-in user. Does not include permission to send mail.",
+    "Id": "e118f1da-5c1c-46cf-bff6-8858d786f46f"
+  },
+  {
+    "Value": "Mail.Read",
+    "DisplayName": "Read mail in all mailboxes",
+    "Description": "Allows the app to read mail in all mailboxes without a signed-in user.",
+    "Id": "810c84a8-4a9e-49e6-bf7d-12d183f40d01"
+  },
+  {
+    "Value": "Mail.ReadBasic",
+    "DisplayName": "Read basic mail in all mailboxes",
+    "Description": "Allows the app to read basic mail properties in all mailboxes without a signed-in user. Includes all properties except body, previewBody, attachments and any extended properties.",
+    "Id": "6be147d2-ea4f-4b5a-a3fa-3eab6f3c140a"
+  },
+  {
+    "Value": "Mail.ReadBasic.All",
+    "DisplayName": "Read basic mail in all mailboxes",
+    "Description": "Allows the app to read basic mail properties in all mailboxes without a signed-in user. Includes all properties except body, previewBody, attachments and any extended properties.",
+    "Id": "693c5e45-0940-467d-9b8a-1022fb9d42ef"
+  },
+  {
+    "Value": "Mail.ReadWrite",
+    "DisplayName": "Read and write mail in all mailboxes",
+    "Description": "Allows the app to create, read, update, and delete mail in all mailboxes without a signed-in user. Does not include permission to send mail.",
+    "Id": "e2a3a72e-5f79-4c64-b1b1-878b674786c9"
+  },
+  {
+    "Value": "Mail.Send",
+    "DisplayName": "Send mail as any user",
+    "Description": "Allows the app to send mail as any user without a signed-in user.",
+    "Id": "b633e1c5-b582-4048-a93e-9f11b44c7e96"
+  },
+  {
+    "Value": "MailboxConfigItem.Read",
+    "DisplayName": "Read all users' UserConfiguration objects",
+    "Description": "Allows the app to read all users' UserConfiguration objects.",
+    "Id": "27d9d776-f4d2-426d-80ad-5f22f2b01b0a"
+  },
+  {
+    "Value": "MailboxConfigItem.ReadWrite",
+    "DisplayName": "Read and write all users' UserConfiguration objects",
+    "Description": "Allows the app to create, read, update and delete all users' UserConfiguration objects.",
+    "Id": "aa6d92d4-b25a-4640-aefe-3e3231e5e736"
+  },
+  {
+    "Value": "MailboxFolder.Read.All",
+    "DisplayName": "Read all the users' mailbox folders",
+    "Description": "Allows the app to read all the users' mailbox folders, without signed-in user.",
+    "Id": "99280d24-a782-4793-93cc-0888549957f6"
+  },
+  {
+    "Value": "MailboxFolder.ReadWrite.All",
+    "DisplayName": "Read and write all the users' mailbox folders",
+    "Description": "Allows the app to read and write all the users' mailbox folders, without signed-in user.",
+    "Id": "fef87b92-8391-4589-9da7-eb93dab7dc8a"
+  },
+  {
+    "Value": "MailboxItem.Export.All",
+    "DisplayName": "Export all the users' mailbox items",
+    "Description": "Allows the app to export all the users' mailbox items, without signed-in user.",
+    "Id": "937550e9-33a3-494b-88ae-d9cd394b1fbb"
+  },
+  {
+    "Value": "MailboxItem.ImportExport.All",
+    "DisplayName": "Allows the app to perform backup and restore for all mailbox items",
+    "Description": "Allows the app to backup, restore, and modify all mailbox items without a signed-in user.",
+    "Id": "76577085-e73d-4f1d-b26a-85fb33892327"
+  },
+  {
+    "Value": "MailboxItem.Read.All",
+    "DisplayName": "Read all the users' mailbox items",
+    "Description": "Allows the app to read all the users' mailbox items, without signed-in user.",
+    "Id": "7d9f353d-a7bd-4fbb-822a-26d5dd39a3ce"
+  },
+  {
+    "Value": "MailboxItem.ReadWrite.All",
+    "DisplayName": "Read and write all users' mailbox items",
+    "Description": "Allows the app to read, write, and delete all users' mailbox items, without a signed-in user.",
+    "Id": "1583d471-fede-4e7c-b062-57e9d60cfb49"
+  },
+  {
+    "Value": "MailboxSettings.Read",
+    "DisplayName": "Read all user mailbox settings",
+    "Description": "Allows the app to read user's mailbox settings without a signed-in user. Does not include permission to send mail.",
+    "Id": "40f97065-369a-49f4-947c-6a255697ae91"
+  },
+  {
+    "Value": "MailboxSettings.ReadWrite",
+    "DisplayName": "Read and write all user mailbox settings",
+    "Description": "Allows the app to create, read, update, and delete user's mailbox settings without a signed-in user. Does not include permission to send mail.",
+    "Id": "6931bccd-447a-43d1-b442-00a195474933"
+  },
+  {
+    "Value": "MailTips.ReadBasic.All",
+    "DisplayName": "Read mail tips for all users",
+    "Description": "Allows the app to read mail tips for all users in the organization without a signed-in user. Mail tips include automatic replies, mailbox status, custom tips, and delivery information.",
+    "Id": "a2c9652d-4d7f-4e4e-9d75-ac32fdc6f413"
+  },
+  {
+    "Value": "OnlineMeetingAiInsight.Read.All",
+    "DisplayName": "Read all AI Insights for online meetings.",
+    "Description": "Allows the app to read all AI Insights for all online meetings, without a signed-in user.",
+    "Id": "c0cf7895-985f-42d4-a693-b618f36674ad"
+  },
+  {
+    "Value": "OnlineMeetingAiInsight.Read.Chat",
+    "DisplayName": "Read all AI Insights for online meetings where the Teams application is installed.",
+    "Description": "Allows the teams-app to read all aiInsights for online meetings where the Teams-app is installed, without a signed-in user.",
+    "Id": "01892c31-3b66-4bcf-b5f5-bf0a03d5ed9f"
+  },
+  {
+    "Value": "SpiffeTrustDomain.Read.All",
+    "DisplayName": "Read SPIFFE trust domains and child resources",
+    "Description": "Allows the app to read your organization's SPIFFE trust domains and child resources without a signed in user.",
+    "Id": "dcdfc277-41fd-4d68-ad0c-c3057235bd8e"
+  },
+  {
+    "Value": "SpiffeTrustDomain.ReadWrite.All",
+    "DisplayName": "Read and write SPIFFE trust domains and child resources",
+    "Description": "Allows the app to read and write your organization's SPIFFE trust domains and child resources without a signed in user.",
+    "Id": "17b78cfd-eeff-447d-8bab-2795af00055a"
+  },
+  {
+    "Value": "TeamsAppInstallation.ManageSelectedForChat.All",
+    "DisplayName": "Manage installation and permission grants of selected Teams apps in all chats",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps in any chat, without a signed-in user. Gives the ability to manage permission grants for accessing those specific chats' data.",
+    "Id": "22b74aab-d9e4-46f7-9424-f24b42307227"
+  },
+  {
+    "Value": "TeamsAppInstallation.ManageSelectedForTeam.All",
+    "DisplayName": "Manage installation and permission grants of selected Teams apps in all teams",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps in any team, without a signed-in user. Gives the ability to manage permission grants for accessing those specific teams' data.",
+    "Id": "b448d252-1f26-4227-b6ff-21ab510975a2"
+  },
+  {
+    "Value": "TeamsAppInstallation.ManageSelectedForUser.All",
+    "DisplayName": "Manage installation and permission grants of selected Teams apps for all user accounts",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps in any user account, without a signed-in user. Gives the ability to manage permission grants for accessing those specific users' data.",
+    "Id": "e97a9235-5b3c-43c4-b37d-6786a173fae4"
+  },
+  {
+    "Value": "TeamsAppInstallation.Read.All",
+    "DisplayName": "Read installed Teams apps for all installation scopes",
+    "Description": "Allows the app to read the Teams apps that are installed in any scope, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "0fdf35a5-82f8-41ff-9ded-0b761cc73512"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadForChat.All",
+    "DisplayName": "Read installed Teams apps for all chats",
+    "Description": "Allows the app to read the Teams apps that are installed in any chat, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "cc7e7635-2586-41d6-adaa-a8d3bcad5ee5"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadForTeam.All",
+    "DisplayName": "Read installed Teams apps for all teams",
+    "Description": "Allows the app to read the Teams apps that are installed in any team, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "1f615aea-6bf9-4b05-84bd-46388e138537"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadForUser.All",
+    "DisplayName": "Read installed Teams apps for all users",
+    "Description": "Allows the app to read the Teams apps that are installed for any user, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "9ce09611-f4f7-4abd-a629-a05450422a97"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadSelectedForChat.All",
+    "DisplayName": "Read selected installed Teams apps in all chats",
+    "Description": "Allows the app to read the selected Teams apps that are installed in any chat, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "53d40ddb-9b27-4c97-b800-985be6041990"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadSelectedForTeam.All",
+    "DisplayName": "Read selected installed Teams apps in all teams",
+    "Description": "Allows the app to read the selected Teams apps that are installed in any team, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "93c6a289-70fd-489e-a053-6cf8f7d772f6"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadSelectedForUser.All",
+    "DisplayName": "Read selected installed Teams apps for all users",
+    "Description": "Allows an app to read, install, upgrade, and uninstall selected apps to any user, without a signed-in user.",
+    "Id": "44fb0e7c-1f9a-47f1-bb9e-7f92d48ed288"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentForChat.All",
+    "DisplayName": "Manage installation and permission grants of Teams apps for all chats",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps in any chat, without a signed-in user. Gives the ability to manage permission grants for accessing those specific chats' data.",
+    "Id": "6e74eff9-4a21-45d6-bc03-3a20f61f8281"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentForTeam.All",
+    "DisplayName": "Manage installation and permission grants of Teams apps for all teams",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps in any team, without a signed-in user. Gives the ability to manage permission grants for accessing those specific teams' data.",
+    "Id": "b0c13be0-8e20-4bc5-8c55-963c23a39ce9"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentForUser.All",
+    "DisplayName": "Manage installation and permission grants of Teams apps in a user account",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps in any user account, without a signed-in user. Gives the ability to manage permission grants for accessing those specific users' data.",
+    "Id": "32ca478f-f89e-41d0-aaf8-101deb7da510"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentSelfForChat.All",
+    "DisplayName": "Allow the Teams app to manage itself and its permission grants for all chats",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself for any chat, without a signed-in user, and manage its permission grants for accessing those specific chats' data.",
+    "Id": "ba1ba90b-2d8f-487e-9f16-80728d85bb5c"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentSelfForTeam.All",
+    "DisplayName": "Allow the Teams app to manage itself and its permission grants for all teams",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself for any team, without a signed-in user, and manage its permission grants for accessing those specific teams' data.",
+    "Id": "1e4be56c-312e-42b8-a2c9-009600d732c0"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteAndConsentSelfForUser.All",
+    "DisplayName": "Allow the Teams app to manage itself and its permission grants in all user accounts",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself for any user account, without a signed-in user, and manage its permission grants for accessing those specific users' data.",
+    "Id": "a87076cf-6abd-4e56-8559-4dbdf41bef96"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteForChat.All",
+    "DisplayName": "Manage Teams apps for all chats",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps in any chat, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "9e19bae1-2623-4c4f-ab6e-2664615ff9a0"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteForTeam.All",
+    "DisplayName": "Manage Teams apps for all teams",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps in any team, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "5dad17ba-f6cc-4954-a5a2-a0dcc95154f0"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteForUser.All",
+    "DisplayName": "Manage Teams apps for all users",
+    "Description": "Allows the app to read, install, upgrade, and uninstall Teams apps for any user, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "74ef0291-ca83-4d02-8c7e-d2391e6a444f"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelectedForChat.All",
+    "DisplayName": "Manage selected installed Teams apps in all chats",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps in any chat, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "25bbeaad-04be-4207-83ed-a263aae76ddf"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelectedForTeam.All",
+    "DisplayName": "Manage selected installed Teams apps in all teams",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps in any team, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "7b5823ae-d0f2-424d-b90c-d843ffada7d9"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelectedForUser.All",
+    "DisplayName": "Manage selected Teams apps installed for all users",
+    "Description": "Allows the app to read, install, upgrade, and uninstall selected Teams apps for any user, without a signed-in user. Does not give the ability to read application-specific settings.",
+    "Id": "650a76ec-4118-4b25-9d3a-1f98048a5ee0"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelfForChat.All",
+    "DisplayName": "Allow the Teams app to manage itself for all chats",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself for any chat, without a signed-in user.",
+    "Id": "73a45059-f39c-4baf-9182-4954ac0e55cf"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelfForTeam.All",
+    "DisplayName": "Allow the Teams app to manage itself for all teams",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself in any team, without a signed-in user.",
+    "Id": "9f67436c-5415-4e7f-8ac1-3014a7132630"
+  },
+  {
+    "Value": "TeamsAppInstallation.ReadWriteSelfForUser.All",
+    "DisplayName": "Allow the app to manage itself for all users",
+    "Description": "Allows a Teams app to read, install, upgrade, and uninstall itself to any user, without a signed-in user.",
+    "Id": "908de74d-f8b2-4d6b-a9ed-2a17b3b78179"
+  },
+  {
+    "Value": "User-Mail.ReadWrite.All",
+    "DisplayName": "Read and write all secondary mail addresses for users",
+    "Description": "Allows the app to read and write secondary mail addresses for all users, without a signed-in user.",
+    "Id": "280d0935-0796-47d1-8d26-273470a3f17a"
+  },
+  {
+    "Value": "UserAuthMethod-Email.Read.All",
+    "DisplayName": "Read all users' email methods",
+    "Description": "Allows the app to read email methods of all users in your organization, without a signed-in user. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.",
+    "Id": "a1e58be0-1095-422b-b067-73434bd7d40f"
+  },
+  {
+    "Value": "UserAuthMethod-Email.ReadWrite.All",
+    "DisplayName": "Read and write all users' email methods",
+    "Description": "Allows the application to read and write email methods of all users in your organization, without a signed-in user. This does not allow the app to see secret information like passwords, or to sign-in or otherwise use the authentication methods.",
+    "Id": "e8ecb853-1435-4a49-95ba-ec5b31b11672"
+  }
+]
